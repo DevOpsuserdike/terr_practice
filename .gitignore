@@ -1,4 +1,5 @@
-.terraform*
-.terraform/
+# Ignore .terraform directories in any folder depth or casing
+**/.terraform/
 *.tfstate*
 .terraform.lock.hcl
+
