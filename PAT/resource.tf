@@ -1,4 +1,4 @@
-resource "aws_instance" "withterr-prod" {
+resource "aws_instance" "withterr-pat" {
     ami = "ami-01edba92f9036f76e"
     instance_type = "t3.micro"
     provider = aws.region-east-prod
